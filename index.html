@@ -1,0 +1,1506 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satpol PP Teens TKI 2027 Messages</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Playfair Display (Serif Elegan) & Plus Jakarta Sans + Inter (Sans-serif Bersih) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        midnight: '#060913',
+                        navy: '#0D1426',
+                        gold: {
+                            200: '#FAF0CA',
+                            300: '#F5E1A4',
+                            400: '#E5C158',
+                            500: '#D4AF37',
+                            600: '#AA8C2C',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Latar belakang malam bertabur bintang dengan kedalaman Luxury Midnight */
+        body {
+            background-color: #060913;
+            background-image: 
+                radial-gradient(ellipse at 50% -15%, rgba(28, 39, 71, 0.78) 0%, rgba(6, 9, 19, 1) 62%),
+                radial-gradient(circle at 85% 88%, rgba(170, 140, 44, 0.1) 0%, transparent 48%),
+                radial-gradient(circle at 12% 70%, rgba(56, 189, 248, 0.05) 0%, transparent 42%);
+            color: #F3F4F6;
+            overflow-x: hidden;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Lapisan subtle grain/noise texture sinematik */
+        .noise-overlay {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 2;
+            opacity: 0.028;
+            background-image: radial-gradient(rgba(255,255,255,0.6) 0.5px, transparent 0.5px);
+            background-size: 3px 3px;
+        }
+
+        /* Ambient Aurora / Nebula Orbs lembut di latar belakang */
+        .aurora-orb {
+            position: fixed;
+            border-radius: 9999px;
+            filter: blur(115px);
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.28;
+            animation: floatOrb 18s ease-in-out infinite alternate;
+        }
+        .aurora-orb-1 {
+            top: -130px;
+            left: 8%;
+            width: 44vw;
+            height: 44vw;
+            max-width: 560px;
+            max-height: 560px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.5) 0%, rgba(170, 140, 44, 0) 70%);
+        }
+        .aurora-orb-2 {
+            bottom: 4%;
+            right: -6%;
+            width: 48vw;
+            height: 48vw;
+            max-width: 600px;
+            max-height: 600px;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.28) 0%, rgba(17, 24, 39, 0) 70%);
+            animation-delay: -9s;
+            animation-duration: 22s;
+        }
+        .aurora-orb-3 {
+            top: 42%;
+            left: -10%;
+            width: 34vw;
+            height: 34vw;
+            max-width: 420px;
+            max-height: 420px;
+            background: radial-gradient(circle, rgba(245, 225, 164, 0.16) 0%, rgba(17, 24, 39, 0) 70%);
+            animation-delay: -4s;
+            animation-duration: 25s;
+        }
+
+        @keyframes floatOrb {
+            0% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(38px, 28px) scale(1.08); }
+            100% { transform: translate(-25px, 46px) scale(0.95); }
+        }
+
+        /* Canvas untuk bintang berkelap-kelip, bintang jatuh, kembang api & konfeti emas */
+        #bg-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        /* Efek kaca gelap (Glassmorphism) mewah + Cursor Spotlight Glow */
+        .glass-card {
+            position: relative;
+            background: linear-gradient(155deg, rgba(16, 24, 46, 0.72) 0%, rgba(10, 15, 30, 0.62) 100%);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.24);
+            box-shadow: 
+                0 24px 60px rgba(0, 0, 0, 0.62),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1),
+                inset 0 0 28px rgba(212, 175, 55, 0.035);
+            transition: border-color 0.4s ease, box-shadow 0.4s ease, transform 0.3s ease;
+        }
+
+        /* Spotlight dinamis mengikuti kursor di kartu */
+        .spotlight-card {
+            overflow: hidden;
+        }
+        .spotlight-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(
+                440px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+                rgba(245, 225, 164, 0.11),
+                transparent 46%
+            );
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            pointer-events: none;
+            z-index: 0;
+        }
+        .spotlight-card:hover::before {
+            opacity: 1;
+        }
+        .spotlight-card:hover {
+            border-color: rgba(245, 225, 164, 0.42);
+            box-shadow: 
+                0 30px 72px rgba(0, 0, 0, 0.68),
+                0 0 36px rgba(212, 175, 55, 0.12),
+                inset 0 1px 0 rgba(255, 255, 255, 0.14);
+        }
+
+        /* Efek kilau emas pada teks */
+        .text-gold-gradient {
+            background: linear-gradient(120deg, #FAF0CA 0%, #D4AF37 32%, #FFF3C4 52%, #AA8C2C 78%, #FAF0CA 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 240% auto;
+            animation: shine 7s linear infinite;
+        }
+
+        @keyframes shine {
+            to { background-position: 240% center; }
+        }
+
+        /* Animasi muncul lembut */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px) scale(0.985);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+        .animate-fade-up {
+            animation: fadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* Animasi pembukaan kartu pesan rahasia (Envelope Reveal) */
+        @keyframes envelopeOpen {
+            0% {
+                opacity: 0;
+                transform: translateY(28px) scale(0.92) rotateX(6deg);
+                filter: blur(5px);
+            }
+            60% {
+                opacity: 1;
+                transform: translateY(-4px) scale(1.01) rotateX(0deg);
+                filter: blur(0);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1) rotateX(0deg);
+                filter: blur(0);
+            }
+        }
+        .animate-envelope-open {
+            animation: envelopeOpen 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            transform-origin: center top;
+        }
+
+        /* Animasi caption momen masuk */
+        @keyframes captionFade {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-caption {
+            animation: captionFade 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* Animasi flip/pulse lembut saat detik berubah */
+        @keyframes tickPulse {
+            0% { transform: scale(1); text-shadow: 0 0 0 rgba(245, 225, 164, 0); }
+            45% { transform: scale(1.09); text-shadow: 0 0 20px rgba(245, 225, 164, 0.65); }
+            100% { transform: scale(1); text-shadow: 0 0 0 rgba(245, 225, 164, 0); }
+        }
+        .tick-pulse {
+            animation: tickPulse 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        /* Animasi shake saat kode salah */
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            15% { transform: translateX(-8px); }
+            30% { transform: translateX(7px); }
+            45% { transform: translateX(-6px); }
+            60% { transform: translateX(5px); }
+            75% { transform: translateX(-3px); }
+            90% { transform: translateX(2px); }
+        }
+        .animate-shake {
+            animation: shake 0.48s cubic-bezier(.36,.07,.19,.97) both;
+        }
+
+        /* Chip Highlight Momen 2026 */
+        .moment-chip {
+            transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .moment-chip:hover {
+            transform: translateY(-2px);
+            background-color: rgba(212, 175, 55, 0.16);
+            border-color: rgba(245, 225, 164, 0.5);
+            box-shadow: 0 6px 18px rgba(212, 175, 55, 0.14);
+        }
+        .moment-chip.active {
+            background-color: rgba(212, 175, 55, 0.26);
+            border-color: rgba(250, 240, 202, 0.78);
+            color: #FAF0CA;
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+            transform: translateY(-1px) scale(1.03);
+        }
+
+        /* Glowing tip pada progress bar */
+        .progress-glow-tip::after {
+            content: '';
+            position: absolute;
+            right: -3px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 10px;
+            height: 10px;
+            border-radius: 9999px;
+            background: #FAF0CA;
+            box-shadow: 0 0 12px 3px rgba(245, 225, 164, 0.85);
+        }
+
+        /* Animasi Equalizer kecil untuk tombol Cozy Jazz */
+        @keyframes eqBar {
+            0%, 100% { height: 4px; }
+            50% { height: 14px; }
+        }
+        .eq-bar {
+            width: 2.5px;
+            border-radius: 9999px;
+            background-color: #F5E1A4;
+            height: 4px;
+        }
+        .eq-active .eq-bar:nth-child(1) { animation: eqBar 0.9s ease-in-out infinite; }
+        .eq-active .eq-bar:nth-child(2) { animation: eqBar 0.65s ease-in-out infinite 0.15s; }
+        .eq-active .eq-bar:nth-child(3) { animation: eqBar 1.05s ease-in-out infinite 0.3s; }
+
+        /* Custom subtle scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #060913;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(212, 175, 55, 0.28);
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(212, 175, 55, 0.5);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-gold-500/30 selection:text-gold-200 relative">
+
+    <!-- Lapisan Ambient & Tekstur -->
+    <div class="aurora-orb aurora-orb-1" aria-hidden="true"></div>
+    <div class="aurora-orb aurora-orb-2" aria-hidden="true"></div>
+    <div class="aurora-orb aurora-orb-3" aria-hidden="true"></div>
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- Canvas Latar Belakang (Bintang, Bintang Jatuh, Kembang Api & Konfeti Emas) -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Banner Mode Simulasi (Muncul saat toggle aktif) -->
+    <div id="simulation-banner" class="hidden fixed top-0 left-0 right-0 z-40 bg-gold-500/15 backdrop-blur-md border-b border-gold-400/35 py-2 px-4 text-center">
+        <p class="text-[11px] sm:text-xs text-gold-200 tracking-wide font-medium">
+            ✨ Mode Simulasi Aktif — Kamu sedang melihat preview suasana <strong>1 Januari 2027, 00:00 WIB</strong>
+        </p>
+    </div>
+
+    <!-- Tombol Ambient Cozy Jazz (Pojok Kanan Atas) -->
+    <button 
+        type="button" 
+        id="audio-toggle-btn" 
+        aria-label="Toggle Cozy Jazz Lounge"
+        title="Nyalakan / Matikan Cozy Jazz Lounge"
+        class="fixed top-3 right-3 sm:top-5 sm:right-5 lg:top-6 lg:right-6 z-50 flex items-center gap-2 sm:gap-2.5 px-3 py-2 sm:px-3.5 rounded-full bg-navy/75 backdrop-blur-md border border-gold-500/30 text-gold-200 hover:bg-gold-500/15 hover:border-gold-400/60 shadow-lg transition cursor-pointer"
+    >
+        <svg id="audio-icon-off" xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2" />
+        </svg>
+        <div id="audio-eq" class="hidden eq-active items-end gap-[2.5px] h-4 w-4 justify-center" aria-hidden="true">
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+        </div>
+        <span id="audio-label" class="hidden sm:inline text-[11px] font-medium tracking-wider uppercase">Jazz Off</span>
+    </button>
+
+    <!-- Konten Utama -->
+    <main class="relative z-10 w-full max-w-4xl lg:max-w-5xl mx-auto px-4 sm:px-6 md:px-8 pt-16 pb-14 sm:pt-20 sm:pb-20 lg:pt-24 lg:pb-24 flex-grow">
+        
+        <!-- Header & Pesan General -->
+        <header class="text-center mb-10 sm:mb-14 lg:mb-16 animate-fade-up">
+            <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3.5 sm:px-4 py-1.5 rounded-full border border-gold-500/35 bg-gold-500/10 backdrop-blur-md text-gold-200 text-[10px] sm:text-xs md:text-sm tracking-[0.14em] sm:tracking-[0.18em] uppercase mb-5 sm:mb-6 shadow-lg shadow-gold-500/5 max-w-full">
+                <span class="text-gold-400 animate-pulse">✦</span>
+                <span class="truncate">Satpol PP Teens TKI 2027</span>
+                <span class="text-gold-400 animate-pulse">✦</span>
+            </div>
+
+            <h1 class="font-serif text-[2.45rem] sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-3 sm:mb-4 text-gold-gradient leading-[1.12] drop-shadow-sm">
+                Happy New Year<br>2027
+            </h1>
+            
+            <p class="text-xs sm:text-sm md:text-base text-gold-300/85 font-serif italic mb-2.5 sm:mb-3 px-2">
+                "Merry Christmas and Happy New Year kawan-  kawan!!!."
+            </p>
+            <p class="text-[11px] sm:text-xs text-gray-500 mb-7 sm:mb-9 flex items-center justify-center gap-1.5 px-2">
+                <span>✨</span>
+                <span>Tip: Klik atau ketuk area langit malam untuk menyalakan kembang api</span>
+            </p>
+
+            <!-- Kartu Pesan General -->
+            <div class="glass-card spotlight-card rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 text-left sm:text-center max-w-2xl lg:max-w-3xl mx-auto mb-10 sm:mb-12">
+                <div class="relative z-10">
+                    <p class="text-gold-200 font-semibold leading-relaxed text-sm sm:text-base md:text-lg mb-3.5 sm:mb-4 tracking-wide">
+                        Happy New Year TEENS TKI YUHUUUUUUUUUU!!!
+                    </p>
+                    <p class="text-gray-200/95 leading-relaxed text-[13.5px] sm:text-[15px] md:text-[15.5px] mb-4 break-words">
+                        Ga kerasa yagesya, udah 2027 aja, 
+                        perasaan baru kemaren kita anak anak pw ngisi natalan kids, trus surprise wisudanya parel tian, 
+                        trus kita rayain wisudanya allena juga, yang paling gong sih awal taun jere yang tisoledad dari motor
+                         AWOKWOAWOWKAKOWKWOWAKO sama ebi juga yang darderdor ikutan first time tisoledad dari motor juga, 
+                         cuman keknya lebih parah yah dari jere hohohoho. Dan beberapa minggu kemaren kita hangout bareng ke Braga, 
+                         dengan rencana awalnya ke skorz, trus mau jalan pagi and jajan, eh akhirnya kita ke Braga wkwkwk. 
+                         Thankyou untuk 2026 ini ya, buat segala momen dan kesulitan yang kita hadapin bareng-bareng semoga kita bisa lewatin 2027 dengan baik
+                    </p>
+                    <p class="text-gray-200/95 leading-relaxed text-[13.5px] sm:text-[15px] md:text-[15.5px] break-words">
+                        Memasuki tahun <strong class="text-gold-300 font-semibold">2027</strong>, semoga apa yang kita usahakan dan rencanakan dapat berjalan lancar, masalah apapun kita lewatin bareng-bareng, 
+                        kita tarik lagi lebih banyak domba Allah ke persekutuan kita, sama-sama tumbuh dan berkembang dalam Kristus, 
+                        kobarkan terus api semangat kalian, tetap melayani Tuhan dengan segenap hati, jiwa dan pikiran yang utuh, 
+                        yang setia untuk melayani Tuhan dan takut akan Tuhan. Kalau bagi kalian teks ini lumayan singkat, memang singkat karna ini cuman sebagian pesan yang secara umum buat keseluruhan Satpol WKWWKWK.
+                        Tepat jam 12 malam pergantian tahun, bakal ada pesan rahasia buat masing-masing kalian, silahkan kalian masukin kode yang gua kasih sebelumnya untuk ngebuka pesan itu. Thankyou ^^
+                    </p>
+
+                    <!-- Highlight Momen 2026 (Interactive Chips) -->
+                    <div class="mt-7 pt-6 border-t border-gold-500/15">
+                        <p class="text-[11px] uppercase tracking-[0.2em] text-gold-300/75 mb-3.5 font-medium">
+                            ✦ Highlight Momen 2026 Kita ✦
+                        </p>
+                        <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5">
+                            <button type="button" data-moment="pw" class="moment-chip px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-full text-[11px] sm:text-xs bg-gold-500/10 border border-gold-500/25 text-gold-200 cursor-pointer">
+                                🎄 Natalan Kids PW
+                            </button>
+                            <button type="button" data-moment="pareltian" class="moment-chip px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-full text-[11px] sm:text-xs bg-gold-500/10 border border-gold-500/25 text-gold-200 cursor-pointer">
+                                🎓 Wisuda Parel & Tian
+                            </button>
+                            <button type="button" data-moment="allena" class="moment-chip px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-full text-[11px] sm:text-xs bg-gold-500/10 border border-gold-500/25 text-gold-200 cursor-pointer">
+                                🎉 Wisuda Allena
+                            </button>
+                            <button type="button" data-moment="tisoledad" class="moment-chip px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-full text-[11px] sm:text-xs bg-gold-500/10 border border-gold-500/25 text-gold-200 cursor-pointer">
+                                🛵 Insiden dikit
+                            </button>
+                            <button type="button" data-moment="braga" class="moment-chip px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-full text-[11px] sm:text-xs bg-gold-500/10 border border-gold-500/25 text-gold-200 cursor-pointer">
+                                ☕ Hangout Braga
+                            </button>
+                            <button type="button" data-moment="KKR" class="moment-chip px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-full text-[11px] sm:text-xs bg-gold-500/10 border border-gold-500/25 text-gold-200 cursor-pointer">
+                                 KKR Teens
+                            </button>
+                            <button type="button" data-moment="XCL" class="moment-chip px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-full text-[11px] sm:text-xs bg-gold-500/10 border border-gold-500/25 text-gold-200 cursor-pointer">
+                                XCL:Rebloom
+                            </button>
+                        </div>
+                        <div class="min-h-[2.25rem] flex items-center justify-center mt-3">
+                            <p id="moment-caption" class="hidden text-xs sm:text-[13px] text-gold-200/95 italic font-serif bg-gold-500/10 border border-gold-500/20 rounded-xl px-4 py-2"></p>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-5 border-t border-gold-500/15 text-xs sm:text-sm text-gold-300/90 font-serif italic">
+                        — From Tipen muridnya Echa Sumanto, eh salah. Echa Soemantri
+                    </div>
+                </div>
+            </div>
+
+            <!-- Countdown Timer -->
+            <div id="countdown-section" class="max-w-xl mx-auto">
+                <p id="countdown-label" class="text-[11px] sm:text-xs uppercase tracking-[0.22em] text-gray-400 mb-5">
+                    Countdown to the new beginning of our memories and journey 
+                </p>
+                
+                <div id="countdown-grid" class="grid grid-cols-4 gap-2 sm:gap-3.5 md:gap-4 mb-5">
+                    <div class="glass-card spotlight-card rounded-xl sm:rounded-2xl py-3 px-1.5 sm:py-4 sm:px-3 md:py-5 md:px-4 border-gold-500/25">
+                        <div class="relative z-10">
+                            <div id="cd-days" class="font-serif text-xl sm:text-3xl md:text-4xl font-bold text-gold-200 tabular-nums">00</div>
+                            <div class="text-[9px] sm:text-[11px] md:text-xs text-gray-400 uppercase tracking-wider sm:tracking-widest mt-1 sm:mt-1.5">Hari</div>
+                        </div>
+                    </div>
+                    <div class="glass-card spotlight-card rounded-xl sm:rounded-2xl py-3 px-1.5 sm:py-4 sm:px-3 md:py-5 md:px-4 border-gold-500/25">
+                        <div class="relative z-10">
+                            <div id="cd-hours" class="font-serif text-xl sm:text-3xl md:text-4xl font-bold text-gold-200 tabular-nums">00</div>
+                            <div class="text-[9px] sm:text-[11px] md:text-xs text-gray-400 uppercase tracking-wider sm:tracking-widest mt-1 sm:mt-1.5">Jam</div>
+                        </div>
+                    </div>
+                    <div class="glass-card spotlight-card rounded-xl sm:rounded-2xl py-3 px-1.5 sm:py-4 sm:px-3 md:py-5 md:px-4 border-gold-500/25">
+                        <div class="relative z-10">
+                            <div id="cd-minutes" class="font-serif text-xl sm:text-3xl md:text-4xl font-bold text-gold-200 tabular-nums">00</div>
+                            <div class="text-[9px] sm:text-[11px] md:text-xs text-gray-400 uppercase tracking-wider sm:tracking-widest mt-1 sm:mt-1.5">Menit</div>
+                        </div>
+                    </div>
+                    <div class="glass-card spotlight-card rounded-xl sm:rounded-2xl py-3 px-1.5 sm:py-4 sm:px-3 md:py-5 md:px-4 border-gold-400/35">
+                        <div class="relative z-10">
+                            <div id="cd-seconds" class="font-serif text-xl sm:text-3xl md:text-4xl font-bold text-gold-300 tabular-nums">00</div>
+                            <div class="text-[9px] sm:text-[11px] md:text-xs text-gold-300/80 uppercase tracking-wider sm:tracking-widest mt-1 sm:mt-1.5">Detik</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Progress Bar Elegan Menuju Tahun 2027 dengan Glowing Tip -->
+                <div id="year-progress-wrapper" class="max-w-md mx-auto">
+                    <div class="flex items-center justify-between text-[11px] text-gray-400 mb-1.5 px-1">
+                        <span>Perjalanan 2026</span>
+                        <span id="year-progress-text" class="font-mono text-gold-300">0.00%</span>
+                        <span>2027</span>
+                    </div>
+                    <div class="h-1.5 w-full rounded-full bg-navy/90 border border-gold-500/20 shadow-inner relative">
+                        <div id="year-progress-bar" class="h-full rounded-full bg-gradient-to-r from-gold-600 via-gold-400 to-gold-200 transition-all duration-1000 relative progress-glow-tip" style="width: 0%"></div>
+                    </div>
+                </div>
+
+                <!-- Pesan ketika waktu sudah tiba -->
+                <div id="countdown-reached" class="hidden glass-card rounded-2xl py-5 px-6 border-gold-400/50 bg-gold-500/10 shadow-lg shadow-gold-500/10">
+                    <p class="font-serif text-xl sm:text-2xl text-gold-200 font-semibold">
+                        🎉 2027 Is Here !!! 🎉
+                    </p>
+                    <p class="text-xs sm:text-sm text-gray-200 mt-1.5">
+                        Sekarang kalian udah bisa baca pesannya ^^.
+                    </p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Bagian Pesan Rahasia Spesial -->
+        <section id="secret-section" class="max-w-xl lg:max-w-2xl mx-auto animate-fade-up" style="animation-delay: 0.2s;">
+            <div class="glass-card spotlight-card rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 relative overflow-hidden">
+                <!-- Dekorasi sudut emas -->
+                <div class="absolute top-0 right-0 w-40 h-40 bg-gold-500/10 rounded-full blur-3xl -mr-16 -mt-16 pointer-events-none"></div>
+                <div class="absolute bottom-0 left-0 w-32 h-32 bg-blue-500/10 rounded-full blur-3xl -ml-14 -mb-14 pointer-events-none"></div>
+                
+                <div class="relative z-10">
+                    <div class="text-center mb-6">
+                        <div id="lock-icon-wrapper" class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-gold-500/15 border border-gold-500/35 text-gold-200 mb-4 transition-all duration-500 shadow-lg shadow-gold-500/10">
+                            <svg id="icon-locked" xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                            </svg>
+                            <svg id="icon-unlocked" xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8 11V7a4 4 0 118 0m-4 8v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-white mb-2">
+                            Secret Messages
+                        </h2>
+                        <p id="secret-subtitle" class="text-xs sm:text-sm text-gray-400">
+                            Ada satu catatan pribadi yang hanya ditujukan untukmu.
+                        </p>
+                    </div>
+
+                    <!-- Tampilan 1: Terkunci oleh Waktu -->
+                    <div id="time-locked-view" class="text-center py-5 px-4 rounded-2xl bg-midnight/65 border border-gray-700/60">
+                        <p class="text-sm text-gold-300 font-medium mb-2">
+                            🔒 Pesan Masih Dikunci nih 🤐
+                        </p>
+                        <p class="text-xs sm:text-sm text-gray-300 leading-relaxed mb-4">
+                            EITSSS!! Tunggu <strong class="text-white">1 Januari 2027, 00.00 Baru bisa dibuka hohoho</strong>.
+                        </p>
+                        <div class="inline-block px-4 py-2 rounded-xl bg-navy border border-gold-500/25 text-xs text-gold-200 font-mono shadow-inner" id="locked-remaining-text">
+                            Menghitung sisa waktu...
+                        </div>
+                    </div>
+
+                    <!-- Tampilan 2: Form Kode Rahasia (Muncul saat waktu sudah tiba) -->
+                    <div id="secret-form-view" class="hidden">
+                        <form id="secret-form" class="space-y-4">
+                            <div>
+                                <label for="secret-code-input" class="block text-xs sm:text-sm text-gray-300 mb-2 text-center">
+                                    Input Kode yang uda dikasih yes!
+                                </label>
+                                <input 
+                                    type="text" 
+                                    id="secret-code-input" 
+                                    placeholder="Masukin disini gaes! (ex: TIPEN)" 
+                                    autocomplete="off"
+                                    class="w-full px-4 py-3.5 rounded-xl bg-midnight/85 border border-gray-600/80 text-gold-200 placeholder-gray-500 focus:outline-none focus:border-gold-400 focus:ring-2 focus:ring-gold-500/25 text-center uppercase tracking-[0.2em] text-sm sm:text-base transition"
+                            <div id="msg-content" class="text-gray-200 text-[13.5px] sm:text-[15px] md:text-[15.5px] leading-relaxed space-y-3 whitespace-pre-line break-words">
+                            </div>
+
+                            <!-- Kotak Notifikasi Error / Ramah -->
+                            <div id="error-box" class="hidden rounded-xl bg-amber-500/10 border border-amber-400/35 px-4 py-3 text-xs sm:text-sm text-amber-200 text-center">
+                            </div>
+
+                            <button 
+                                type="submit" 
+                                class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-gold-600 via-gold-400 to-gold-500 text-midnight font-bold text-sm sm:text-base shadow-lg shadow-gold-500/25 hover:brightness-110 hover:shadow-gold-400/35 active:scale-[0.98] transition cursor-pointer"
+                            >
+                                Selamat Membaca ✨
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Tampilan 3: Isi Pesan Rahasia (Setelah berhasil dibuka) -->
+                    <div id="secret-message-view" class="hidden">
+                        <div class="rounded-2xl bg-midnight/85 border border-gold-400/45 p-5 sm:p-7 text-left shadow-inner relative overflow-hidden">
+                            <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-gold-600 via-gold-200 to-gold-600"></div>
+                            <div class="flex items-center justify-between border-b border-gold-500/20 pb-3 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-300 font-semibold">✦ Secret Message!</span>
+                                <span id="msg-code-badge" class="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-gold-500/15 text-gold-200 border border-gold-500/25"></span>
+                            </div>
+                            
+                            <h3 class="font-serif text-xl sm:text-2xl text-gold-200 mb-3">
+                                Untuk <span id="msg-recipient-name"></span>,
+                            </h3>
+                            
+                            <div id="msg-content" class="text-gray-200 text-sm sm:text-[15.5px] leading-relaxed space-y-3 whitespace-pre-line">
+                            </div>
+
+                            <div id="msg-verse" class="mt-5 pt-4 border-t border-gray-700/60 text-xs sm:text-sm italic text-gold-300/90 font-serif empty:hidden">
+                            </div>
+                        </div>
+
+                        <!-- Tombol Aksi di Bawah Pesan Rahasia -->
+                        <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                            <button 
+                                type="button" 
+                                id="copy-secret-btn"
+                                class="w-full py-2.5 px-4 rounded-xl bg-gold-500/15 border border-gold-500/35 text-gold-200 hover:bg-gold-500/25 text-xs sm:text-sm font-medium transition cursor-pointer flex items-center justify-center gap-2"
+                            >
+                                <svg id="copy-icon-default" xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                                </svg>
+                                <svg id="copy-icon-check" xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 hidden text-emerald-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                                </svg>
+                                <span id="copy-btn-text">Salin Pesan</span>
+                            </button>
+                            <button 
+                                type="button" 
+                                id="close-secret-btn"
+                                class="w-full py-2.5 px-4 rounded-xl border border-gray-600/80 text-gray-300 hover:text-white hover:border-gold-400/60 text-xs sm:text-sm font-medium transition cursor-pointer"
+                            >
+                                Thankyou For The Best 2026 We've Done
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer & Toggle Mode Simulasi -->
+    <footer class="relative z-10 border-t border-gray-800/80 bg-midnight/85 backdrop-blur-md py-6 px-4 text-center">
+        <p class="text-xs text-gray-500 mb-3">
+              Special From Us in 2026 • For Our New Memories in 2027
+        </p>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- SCRIPT UTAMA: DATA PESAN, LOGIKA & ANIMASI -->
+    <!-- ========================================== -->
+    <script>
+
+        const DAFTAR_PESAN_RAHASIA = {
+            "ANAKAYAM": {
+                nama: "Noona Lisa",
+                pesan: "안녕!! Merry Christmas and Happy New Year yah ikan dilaut lisa disini HAHAHAHAHA, yah ga kerasa udah banyak taun yang kita laluin bareng. Dari yang aku malu-malu buat ke gereja, yang paling pendiem setiap disapa anda, ci gret, ko anggi, ko oki, ko repan. Sekarang lihatlah adikmu ini udah berkembang dan semakin berkembang, entah udah berapa banyak people come and go dalam hidupmu ini. Cuman yang pasti selama masih ada tiptupkebabsapi ini, drummer kesayangan tki ini gabakal pindah kemana-mana hahaha, selalu setia untuk keluargaku satu ini. Jujur-jujuran aja aku masi suka kangen dengan kenang-kenangan masa lalu kita dengan core team lama(ko repan, ko oki, ko anggi) tapi aku juga belajar, kalau namanya hidup ada yang namanya pertemuan dan perpisahan, maka dari itu jadikanlah setiap pertemuan itu berarti dan berkesan bagi kita. Maka dari itu, di 2027 ini ayo kita buat lebih banyak kenangan dan memori untuk kedepannya yah ^^. Ada saatnya dimana kalian para koordinator dan pembina harus meninggalkan kita dan menyerahkan tanggung jawab kalian ke adik-adik kalian ini, dan mungkin beberapa dari kita belom siap dan sanggup :), maka dari itu aku mau ucapin terimakasih buat kerja kerasmu selama 4 tahun aku di Teens TKI ini, and sorry dengan tingkah adik-adikmu ini ya kak ^^ maaf jika ada salah kata dan sikap, sekian berita TvONE hari ini. Eh, salah HAHAHAHAH, maksudnya sorry atas sikap kita and kesalahan kita ditahun 2026 ini, semoga anda memaafkan keplengeran, kekocakan, keimutan, kegilaan kita ini HAHAHAHAHA. Jangan dulu tinggalin adik-adik kecilmu ini dulu, kita belom siap untuk kehilangan keluarga kita tersayang ini hahaha, ketidakhadiran ko oki, ko anggi, dan ko repandug saja sudah lumayan membekas lama dihatiku, apalagi sampai kalian seperti mereka juga, mau kangen berapa lama gueh?? TEGA MAU BIKIN GUA MURUNG 2 ABAD!??? Semoga di 2027 ini kita sama-sama bisa semakin berkembang dan merangkul lebih banyak jemaat dan pelayan yang siap untuk melayani Tuhan dengan segenap hatinya ya. Ingat brok, secapek apapun hidup anda, masih ada adik-adikmu dan keluarga TKI ini hohohoo, feel free aja cerita okeh?? see u di akhir tahun 2027 nanti, longtextku ini senantiasa menanti kalian disetiap penutupan tahun ^^ (jujur saja aku mengetik longtext ini buat kalian satu-satu pun merasa ingin nanges, ngikngok)"
+            },
+            "JEREGANTENG": {
+                nama: "Jegepeng",
+                pesan: "yow jere, Merry Christmas and Happy New Year, gawe dina iki spesial anggo basa jawa hahaha, priye taun iki jer njabat dadi koordinator?? lelah ora ?? Mesthi akeh banget kesibukan yo. Ora kerasa wis 3 taun awake dhewe lewatin bareng yo jer, saka kang awake dhewe pw tansah bareng, tekan menyang natalan kids taun banjur awake dhewe bocah-bocah tki dadi pw disana. Gua mung arep ucapin matur nuwun gawe kerjakeras mu 2 taun iki, proud of you bapak koordinator ^^ kang saka wiwitane kowe nitipin teens tki menyang gua, saiki kowe kang megang maneh teens tki, siji kehormatan (ANJAY AWAWOWWOKAWOK) bisa nampa titipan saka kowe hahahaha. ADUH AH CAPEK MAKE JAWA WKWKWK, yah intinya gitulah ya jer, pasti lu udah lupa ama ucapan lu itu wkwkw, karna emang udah lama dan gua masi inget, selalu inget kata-kata itu. Pokoknya salah satu alasan gua bisa bertahan disini itu karna lu, cilis, dan kalian-kalian ini yang gua anggap keluarga ke-2 gua, ga kerasa udah 4 taun gua disini dan banyak people come and go dihidup gua, maka dari ini gua memohon dengan sangat yah jer. Jangan cabut dulu dari TKI yak wkwk, kita masi perlu koordinator sehebat lu, seasik lu. Kalau bukan karna lu, mungkin kita ga mungkin sebahagia dan seplenger ini wkwkw, makasi buat semua kenangan dan memori yang udah lu kasih di Teens TKI ini. So sorry kalau kita masih banyak salah dari ucapan dan perilaku yah hahaha, di 2027 nanti ayo kita tarik lebih banyak jemaat dan pelayan yang mau melayani Tuhan dengan segenap hati. Sama-sama kita buat kenangan baru lagi, memori baru lagi buat kita ulas balik setiap penutup dan pembuka Tahun ^^, JANGAN NYIUM ASPAL LAGI LU JER AOWKOWKOWKOK. Bawa motor tiati aja dah yee, nyium aspal mulu ntar Ibelnya cemburu gegara lu nyiumin aspal mulu, bukannya sayang Ibel malah sayang aspal lu mah WKWKWKWK. Oiya, semoga berhasil ya hubungan yang kali ini jer, entah udah jadian apa belom, semoga langgeng dan selalu bersama hingga akhir hayat (AZEKKKK) lu ga sendirian jer, sewaktu-waktu lu capek dan perlu tempat bercerita, YA CERITA KE IBEL JANGAN KE GUA, MASALAH LU INI KOK KE GUA LARINYA AOKAWOKAWKOWK, bercanda jer hohoho. Yah feel free aja mau cerita ke gua atau ke adek-adek lu ini ya, jangan nanggung semua sendirian. Gua doain yang terbaik juga buat perkuliahan lu, semoga lu bisa lulus dengan ipk 4, cumlaude, AMINNNNN. See u di penutupan tahun 2027 yak, karna longtext gua akan selalu menanti disetiap penutupan Tahun ^^"
+            },
+            "LULUSANCUMLAUDESKOM": {
+                nama: "Farrel S.Kom",
+                pesan: "EY Koncet awokowak, Merry Christmas and Happy New Year ye. Ah lu mah gausa panjang-panjang lah ye, tau gua lu mager bacanya kan WOAKOWKOWAK, ya simple tudep aja, puzzlenya gimana bre? udah kejawab? yah kalau belom semoga 2027 nanti lu ketemu jawabannya, apapun keputusan yang lu ambil, gua dukung kok. As Long waras dan ngotak, JAN TIBA TIBA LU JADI PRABOWO LU. Gua terror rumah lu kek gitu mah jig. Semoga betah ye disini, bareng kita-kita (yah ytta lah yak) selama lu masi nyaman dan merasa bebas, pilih aja jalan lu, yakinin pilihan lu itu. Semoga kuliah lu juga lancar ye, jangan gila dulu, masih ada semester 2,3 dan kawan-kawan AOWKAWOKAKOWK MAMPOS. Moga-moga lulus ipk 4, cumlaude yee (walau ga mungkin, kalau mungkin juga lu udah kek orang autis keknya WKWKWKWK)"
+            },
+            "LALA": {
+                nama: "Allena Jamsut",
+                pesan: "你好 Allena. 圣诞快乐, 新年快乐！ Yah ga kerasa ye udah diujung 2026 lagi, gua lupa gimana kita bisa deket aoawkowwk, awalnya kek orang asing ye dingin mah dingin bet, sekarang mah udah bestie yee, gimana lu sama Tian?? Baik-baik aja? Atau lu mutusin untuk menyudahi? Gua benar-benar tidak tau dengan kelanjutan kalian, tapi gua doain keputusan lu itu yang terbaik buat lu dan better untuk kedepannya. Thankyou buat 2026 ini, lu udah menjadi tempat cerita yang baik buat masalah hati gua dengan.. yah you know lah hahaha, thank u so much for it, dan kalau hint sedikit tentang gua dan yang sekarang.. (这段关系感觉有点不自在。translate sendiri aja ye hoho) yah gitulah, but its okay kedepannya nanti gua putusin sendiri mau gimana. BTW mangats bre kuliahnya, waktu itu yang pas natalan TKI gua ga terlalu tau spesifik masalah lu apa, cuman kalau memang lu merasa mau untuk memulai di univ baru atau meneruskan dimarnat, semoga tetap tegar dan mampu ngelewatin masa-masa sulit perkuliahan yak. Untuk 2027 nanti semoga semangat pelayanannya tetap berkobar dan semakin berapi-api. Mau sesulit apapun dan secapek apapun, kalau ga kuat feel free buat cerita ke gua atau kita-kita ini ya! jangan ditanggung sendirian lah ye. Sorry juga kalau gua ada salah kata atau sikap selama 2026 ini yak mwohohoho. OIYA SO SORRY PAS NATALAN TIDAK DATENG HUHUHU, NGERJAIN WEB INI SOALNYA HEHEHE. Segitu aja buat tahun ini karna gua banyak nulisin buat masing-masing kalian dengan masalah kalian tersendiri (udah mulai buntu kata-kata hoho) See u di akhir tahun 2027, karna longtext gua selalu menanti disetiap penutup tahun hohoho ^^"
+            },
+            "CEMILIKITIW": {
+                nama: "Ci Elikas hahahay hayuks",
+                pesan: "MONYEONG, eh salah. ANNYEONG!! Merry Christmas and Happy New Year yah ci elikas wowowowowowww, wah tidak terasa sudah 4 taun berlalu semenjak kedatangan saya di TKI ini hohohoo, dan salah satu kakak-kakak pembina yang membantu gua berkembang disini itu anda, terimakasih ya atas 4 taun yang berkesan selama ini. Yah memang tahun ini spesial gua buatin seperti ini karna pasti bosan kalau cuman teks biasa di whatsapp, makanya gua ngide make ginian hahaha. So, gimana yor kuliah? sudah semester ke 4 sepertinya yah tahun ini?? makin stres yak? wkwkwk semangat yess, apalagi udah punya ayang ni sekarang hohoho, makin semangat lah yak nugasnya. Pelayanannya juga tetep harus semangat yes! percayalah 2027 nanti makin darderdor, makin banyak pelayan yang bisa membantu anda dalam mulmed dan singer wkwkw,sering-sering ke TKI lagi ye!!! ITU SIBUKNYA GEBUGIN DULU COBA BIAR ANDA TEH BISA KE TKI! mana meh gelud aku ama tugas-tugasmu itu, haduhhh. Oiya thank u untuk 2026 ini dan sorry yah kalau ada salah sikap dan kata selama 2026 ini hohoho. Tetep semangat yah pelayanannya di 2027 ini, kibarkan api smeangatmu itu nak! ayo kita tarik lebih banyak jemaat dan pelayan ke TKI ini ^^. Oke see u yah di penutup tahun 2027 nanti, karna longtext gua akan selalu menanti kalian di setiap penutup tahun"
+            },
+            "EBIFURAI": {
+                nama: "Maumau 동생",
+                pesan: "你好 ebifurai hohoho, 메리 크리스마스 그리고 새해 복 많이 받으세요. Kalau pusing... ya translate weh lah wkwkw, biasa juga kita begini kalau ngechat, yang 1 korea yang 1 china wkwkw. Apa yah... berhubung lu yang paling kecil dan paling muda, banyakkkkkkk yang mau disampein. (yayayaya spesial dikit lah lau, biar makin semangat) first, 확실한 것, 추억과 행복이 가득했던 1년 동안 고마웠어요 ( yang udah pasti, thank u buat 1 tahun yang menyenangkan dan penuh kenangan ini) baek nih gua ngasih translate... nanti sisanya translate sendiri aja WKWKWKWK. Gua gapernah kepikiran dari kita yang 3 tahun lalu kek orang gakenal, cuman sekedar tau muka dan nama berakhir akrab seperti ini, jadi satu keluarga hahaha. And ada satu momen dimana kita ngerasain perlu satu sama lain, entah perasaan apa yang muncul pada waktu itu.. entah masih lu rasain atau ngga hahaha. 说实话，那时候确实有点迷糊. Yang pasti.. pernah dalam beberapa waktu perasaan itu muncul lagi setidaknya cuman sepercik, maybe lu sudah melupakannya tapi baguslah, mungkin itu lebih baik buat lu. Entah kenapa rasanya selalu ada penghalang yang ngehalangin ketika ada suatu niat yang pengen disampein :) but its okay lahh, mungkin bener adanya perkataan 'suatu saat pasti akan dipertemukan kembali dengan versi terbaik dari diri kita masing-masing' but, who knows?? kita liat aja bagaimana semesta ini bekerja dan membawa kita ini. 지금은 너를 정말 아끼는 동생으로 생각해 ^^ Thank u ya udah pernah ada disaat gua perlu tempat untuk cerita dan berteduh sejenak dari kesibukan gua yang melelahkan. Bakal gua inget banget pas lu ketiduran sampe subuh pas gua lagi ngedit projek film gua.. trus subuh subuh lu bangun dan nyuruh gua untuk istirahat HAHAHAAHHA. Mungkin kalau ada yang bisa gua sampein sekarang terkait keadaan gua sekarang.. gua baik-baik aja, 하지만 요즘 내 관계가 좀 불편하게 느껴져. Entah keputusan apa yang akan gua ambil kedepannya.. biarkanlah gua merenungkan itu sendiri. BTW, setengah tahun lagi kelas 12 nih yee wkwkw, gimana kelas 11 ini?? udah lumayan capek pasti, nilai rapotnya memuaskan?? kalau belum, gapapa. You already do the best! coba lagi di semester 2 nanti yeah. Gua doain yang terbaik buat akademik lu, kelas 12 nanti semua bakal kerasa cepet dan... lelahnya bakal sedikit ngga kerasa. Percayalah, kelas 12 nanti lu bakal merasa 'ga kerasa beberapa bulan lagi gua lulus' dan... yang bakal lu kangenin adalah moment-moment lu dengan temen-temen lu yang gabakal bisa diulang, belum lagi nanti lu harus mikirin kuliah lu. Banyakin moment-moment dengan teman lu, jangan terlalu fokus mikirin akademik, ada baiknya lu istirahat dan nikmatin setiap moment yang lu lewatin, karna itu gabakal bisa terulang lagi. Sama halnya dengan Teens TKI ini. Kelak disaat keinginan lu buat kuliah di luar negeri tercapai(AMINNNNNNN) pasti lu bakal kangen dengan moment-moment yang pernah dilaluin, people come and go in this life.. gua udah ngerasain banyak people come and go didalam hidup gua.. dan yang gua sesali untuk pertama kalinya adalah 'kenapa gua ngga habisin lebih banyak waktu dengan mereka?' gua gamau sampai lu ngerasain itu, jadi buatlah sebanyak mungkin kenangan yang bisa lu ukir, dan kalau lu bisa kuliah keluar negeri nanti(AMINNNN 10000x) yang paling kangen kayaknya gua haha, gada bocah yang soft spoken (katanya mah) dan sama plengernya kayak jere wkwkwkkw. At least... people come and go tapi khusus lu dan para kakak pembina jangan sampe pergi... GUA KURUNG LU SEMUA KALAU PERLU BIAR GA PERGI! banyak yang masih mau gua kasih tau, but bakal kepanjangan keknya. Intinya nikmatin masa-masa sekolah lu ini, puas-puasin main dan buat kenangan sebanyak mungkin ya adik kecil. Last, sorry if i ever make u felt hurt, atau mungkin lu merasa ga nyaman atas sikap dan tutur kata gua selama beberapa tahun kebelakang, di 2027 ini.. sama kayak yang lain, sama-sama kita tarik lebih banyak jemaat dan pelayan yang mau melayani Tuhan dengan segenap hati yaa!! jangan sampe api semangat lu padam ye bocah!! 别让你的热情熄灭呀!! so... 2027년 연말에 보자 ^^ longtext gua bakal selalu menanti disetiap penutupan tahun. 항상 웃고 행복해야 해, 마우마우야 ^^ (要一直保持微笑，每天都要开开心心的哦，学妹^^) itu artinya sama aja wkkww, translate aja salah satu "
+            },
+            "BRAM": {
+                nama: "tianjamsutgeming",
+                pesan: "anjay Merry Christmas and Happy New Year yak sebas, aduh keknya lu sama kek parel nih males baca panjang yekan, yah tudep singkat ajalah yak. kumaha bre kuliahna?? capek bet ye keknya kudu nge serving plate, kudu merhatiin table manner wkwkwk, yah mangat lah yak. Masih banyak semester kedepan sebelum lu lulus wkwkw, pasti makin darderdor makin stress. yah thank u ye 2026 ini, moga moga 2027 nanti bertiga ni tetep jadi tiga serangkai pembantai PW, ANJAY WKWKWKWK. Tetep semangat pelayanannya yak! sama-sama tarik jemaat baru dan pelayan baru, ya biar kita ga capek yekan tiap minggu full pelayanan wkwkw"
+            },
+            "GRETONG": {
+                nama: "gretatitutetot",
+                pesan: "ANNYEONG CI GRETTTTT!! Merry Christmas and Happy New Year yeahh hohohoo!! jujurly kita sudah melewati banyak tahun yah wkwkw, kamu inget pertama kali aku masuk ke Teens TKI bagaimana?? BETUL SEKALI, pendiem dan intropert. Eh, sekarang malah jadi kayak reog, gatau malu WKWKWKWKW. Yah... ternyata udah 4 taun semenjak gua baru masuk pertama kali di TKI ini, very thankful banget dengan kehadiran anda dan cilis yang pertama kali ngegreet gua ^^ tanpa kalian mungkin gua tidak ada disini.. maybe seandainya kalian tidak ngegreet gua, mungkin gua udah menjadi jemaat yang tetep pemalu dan tidak seplenger ini HAHAHAHA. Pokoknya sangat sangat berterimakasih atas 4 tahun ini, makasi sudah membimbing gua dan kawan-kawan, walaupun begitu gua ini tetep adik kecil dimata kalian para kakak-kakak hahaha. I know ada saatnya people come and go, setidaknya itu yang sudah kita rasakan 3 tahun lalu, ko repandug sudah tidak disini, ko acong sudah diluar negeri, and ko oki juga udah pindah gereja. Tapi, mau gimanapun itulah hidup yakan?? setiap pertemuan pasti selalu ada perpisahan, dan aku sebagai adikmu ini belom siap untuk ditinggal kakak-kakak sekalian :) terlebih lagi anda dan ci elikas pun sudah mulai sibuk.. biarkan adikmu ini menyiapkan diri dan siap untuk menanggung tanggung jawab yang lebih besar kedepannya, setelah kita siap barulah kalian boleh meninggalkan kita yah :) tapi tetep aja gua gamau WAHAHAHAHA, klean harus tetep di TKI ampe TKI bubar hohoho, yang dimana TKI gabakal pernah bubar, maka dari itu kalian tidak diperkenankan meninggalkan Teens TKI hoho (Diatur dalam Aturan Daerah Pemerintah Tipen UUD Republik Tiptup tahun 2026 No 1945) terakhir, tetep semangat yah di perkuliahannya, gua tau pasti kalian sudah stress dengan tugas-tugas dan dosen yang gajelas wkwkw. SEMANGAT YES! and sorry kalau gua masi banyak sikap dan tutur kata yang salah yah hehe. Segitu aja buat penutupan tahun 2026 ini, 2027 ini sama-sama kita tarik lebih banyak jemaat dan pelayan yang siap melayani Tuhan dengan segenap hati yaa. See u di penutupan tahun 2027 nanti ^^ karna longtext gua akan selalu menunggu kalian di setiap penutup tahun."
+            },
+            "TIPEN": {
+                nama: "apa klean kesini hayoo, ketahuan hayo",
+                pesan: "HAYOOOOO, SAPA NI YANG ISENG MAKE NAMA GUA HAYO AWOKAWOKWKO, gada, gada pesen apa apa buat gueh, yakali nulis sendiri, balik kalian hey balik! kepo yah kalian ni?? ckckckckck balik sono balik!!!!!"
+            }
+        };
+
+        /**
+         * ====================================================================
+         * 2. KONFIGURASI WAKTU TARGET (1 JANUARI 2027 PUKUL 00:00:00 WIB)
+         * ====================================================================
+         */
+        const START_OF_2026 = new Date("2026-01-01T00:00:00+07:00").getTime();
+        const TARGET_DATE = new Date("2027-01-01T00:00:00+07:00").getTime();
+
+        const MOMENT_CAPTIONS = {
+            pw: "Tipen, Tian, Parel, Jere, dan Greta dalam menghadapi si bro tersayang (HUEKKK) 🎄✨",
+            pareltian: "SURPRES MADERPADER, tian parel udah lulus ae dari sekolah oren 🎓🎉",
+            allena: "EH Si jago jamsut ini juga udah lulus aja dari binbak 🥳",
+            tisoledad: "eleug eleug, jere udah first kiss ama aspal, disusul ama ebi yang fomo juga WKWKWKW 🛵💨",
+            braga: "Begaul hey begaul!! ngopi kita, jajan jajan bareng ☕🌆",
+            KKR: "Aduhhhhh, macet berjam-jam busett gegara Persib, tapi gapapa yang penting PERSIB MENANG!!!",
+            XCL: "XCL Terasik tahun ini, banyak keseruan dan gong yang ngegong banget"
+        };
+
+        let isSimulationMode = false;
+        let hasCelebratedNewYear = false;
+        let lastSecondValue = null;
+
+        // Elemen DOM
+        const cdDays = document.getElementById('cd-days');
+        const cdHours = document.getElementById('cd-hours');
+        const cdMinutes = document.getElementById('cd-minutes');
+        const cdSeconds = document.getElementById('cd-seconds');
+        const countdownGrid = document.getElementById('countdown-grid');
+        const countdownLabel = document.getElementById('countdown-label');
+        const countdownReached = document.getElementById('countdown-reached');
+        const yearProgressWrapper = document.getElementById('year-progress-wrapper');
+        const yearProgressBar = document.getElementById('year-progress-bar');
+        const yearProgressText = document.getElementById('year-progress-text');
+
+        const timeLockedView = document.getElementById('time-locked-view');
+        const lockedRemainingText = document.getElementById('locked-remaining-text');
+        const secretFormView = document.getElementById('secret-form-view');
+        const secretMessageView = document.getElementById('secret-message-view');
+        const secretForm = document.getElementById('secret-form');
+        const secretCodeInput = document.getElementById('secret-code-input');
+        const errorBox = document.getElementById('error-box');
+        const closeSecretBtn = document.getElementById('close-secret-btn');
+        const copySecretBtn = document.getElementById('copy-secret-btn');
+        const copyBtnText = document.getElementById('copy-btn-text');
+        const copyIconDefault = document.getElementById('copy-icon-default');
+        const copyIconCheck = document.getElementById('copy-icon-check');
+
+        const iconLocked = document.getElementById('icon-locked');
+        const iconUnlocked = document.getElementById('icon-unlocked');
+        const lockIconWrapper = document.getElementById('lock-icon-wrapper');
+        const secretSubtitle = document.getElementById('secret-subtitle');
+
+        const msgCodeBadge = document.getElementById('msg-code-badge');
+        const msgRecipientName = document.getElementById('msg-recipient-name');
+        const msgContent = document.getElementById('msg-content');
+        const msgVerse = document.getElementById('msg-verse');
+
+        const toggleSimBtn = document.getElementById('toggle-sim-btn');
+        const simBanner = document.getElementById('simulation-banner');
+        const simDot = document.getElementById('sim-dot');
+        const simBtnText = document.getElementById('sim-btn-text');
+
+        const momentCaption = document.getElementById('moment-caption');
+
+        const padZero = (num) => String(Math.floor(num)).padStart(2, '0');
+
+        /**
+         * ====================================================================
+         * 7. COZY NEW YEAR BOSSA NOVA SYNTHESIZER (WEB AUDIO API)
+         * Progresi cerah & penuh harapan: Fmaj9 -> D9 -> Gm9 -> C13
+         * Tempo ~112 BPM (eighth-note grid = 268ms) dengan Bossa Clave,
+         * Root-Fifth Bass, Rhodes Comping, Soft Shaker & Wood Rimshot
+         * ====================================================================
+         */
+        let audioCtx = null;
+        let masterGain = null;
+        let jazzDelay = null;
+        let jazzDelayFeedback = null;
+        let jazzFilter = null;
+        let tremoloOsc = null;
+        let tremoloGain = null;
+        let vinylSource = null;
+        let isAudioPlaying = false;
+        let jazzInterval = null;
+        let stepIndex = 0;
+        let currentSongMode = 'bossa'; // 'bossa' (sebelum 00:00) atau 'ballad' (1 Jan 2027 00:00)
+        let isTransitioningSong = false;
+        let transitionTimer = null;
+
+        const audioToggleBtn = document.getElementById('audio-toggle-btn');
+        const audioIconOff = document.getElementById('audio-icon-off');
+        const audioEq = document.getElementById('audio-eq');
+        const audioLabel = document.getElementById('audio-label');
+
+        const STEP_MS = 268; // ~112 BPM eighth-note grid untuk Bossa Nova
+        const BALLAD_STEP_MS = 520; // ~58 BPM lembut untuk 2027 Ballad
+
+        // Progresi Bossa Nova (sebelum 00:00 WIB): Fmaj9 -> D9 -> Gm9 -> C13
+        const BOSSA_PROGRESSION = [
+            { root: 87.31, fifth: 130.81, chord: [174.61, 220.00, 261.63, 329.63, 392.00] }, // Fmaj9
+            { root: 73.42, fifth: 110.00, chord: [146.83, 185.00, 220.00, 261.63, 329.63] }, // D9
+            { root: 98.00, fifth: 146.83, chord: [196.00, 233.08, 293.66, 349.23, 440.00] }, // Gm9
+            { root: 65.41, fifth: 98.00,  chord: [130.81, 164.81, 233.08, 293.66, 440.00] }  // C13
+        ];
+
+        // Progresi Warm 2027 Ballad (mulai 1 Jan 2027 00:00 WIB)
+        const BALLAD_PROGRESSION = [
+            { bass: 130.81, pad: [130.81, 196.00, 246.94, 329.63], arp: [261.63, 329.63, 392.00, 493.88, 587.33, 493.88, 392.00, 329.63] }, // Cmaj9
+            { bass: 123.47, pad: [123.47, 196.00, 246.94, 293.66], arp: [246.94, 293.66, 392.00, 493.88, 587.33, 493.88, 392.00, 293.66] }, // G/B
+            { bass: 110.00, pad: [110.00, 164.81, 220.00, 261.63], arp: [220.00, 261.63, 329.63, 392.00, 493.88, 392.00, 329.63, 261.63] }, // Am9
+            { bass: 87.31,  pad: [87.31,  174.61, 220.00, 261.63], arp: [174.61, 220.00, 261.63, 329.63, 392.00, 329.63, 261.63, 220.00] }  // Fmaj9
+        ];
+
+        function initAudio() {
+            if (!audioCtx) {
+                const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                audioCtx = new AudioContextClass();
+
+                masterGain = audioCtx.createGain();
+                masterGain.gain.setValueAtTime(0.85, audioCtx.currentTime);
+
+                // Warm lowpass filter agar suara nyaman di telinga
+                jazzFilter = audioCtx.createBiquadFilter();
+                jazzFilter.type = 'lowpass';
+                jazzFilter.frequency.setValueAtTime(1650, audioCtx.currentTime);
+                jazzFilter.Q.setValueAtTime(0.7, audioCtx.currentTime);
+
+                // Simulasi delay / reverb ruangan kafe yang hangat
+                jazzDelay = audioCtx.createDelay();
+                jazzDelay.delayTime.setValueAtTime(0.32, audioCtx.currentTime);
+                jazzDelayFeedback = audioCtx.createGain();
+                jazzDelayFeedback.gain.setValueAtTime(0.28, audioCtx.currentTime);
+
+                const delayWet = audioCtx.createGain();
+                delayWet.gain.setValueAtTime(0.26, audioCtx.currentTime);
+
+                jazzFilter.connect(masterGain);
+                jazzFilter.connect(jazzDelay);
+                jazzDelay.connect(jazzDelayFeedback);
+                jazzDelayFeedback.connect(jazzDelay);
+                jazzDelay.connect(delayWet);
+                delayWet.connect(masterGain);
+
+                masterGain.connect(audioCtx.destination);
+            }
+            if (audioCtx.state === 'suspended') {
+                audioCtx.resume().catch(() => {});
+            }
+        }
+
+        function playFeltPianoNote(freq, volume = 0.032, duration = 2.0) {
+            if (!audioCtx || !jazzFilter) return;
+            const now = audioCtx.currentTime;
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(freq, now);
+
+            gain.gain.setValueAtTime(0.0001, now);
+            gain.gain.linearRampToValueAtTime(volume, now + 0.025);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+            osc.connect(gain);
+            gain.connect(jazzFilter);
+            osc.start(now);
+            osc.stop(now + duration + 0.05);
+        }
+
+        function playWarmPad(notes, duration = 4.0) {
+            if (!audioCtx || !jazzFilter) return;
+            const now = audioCtx.currentTime;
+            notes.forEach((freq) => {
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(freq, now);
+
+                gain.gain.setValueAtTime(0.0001, now);
+                gain.gain.linearRampToValueAtTime(0.018, now + 0.8);
+                gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+                osc.connect(gain);
+                gain.connect(jazzFilter);
+                osc.start(now);
+                osc.stop(now + duration + 0.1);
+            });
+        }
+
+        function playShaker() {
+            if (!audioCtx || !masterGain) return;
+            const now = audioCtx.currentTime;
+            const bufLen = Math.floor(audioCtx.sampleRate * 0.035);
+            const buf = audioCtx.createBuffer(1, bufLen, audioCtx.sampleRate);
+            const data = buf.getChannelData(0);
+            for (let i = 0; i < bufLen; i++) {
+                data[i] = (Math.random() * 2 - 1) * (1 - i / bufLen);
+            }
+            const src = audioCtx.createBufferSource();
+            src.buffer = buf;
+
+            const hp = audioCtx.createBiquadFilter();
+            hp.type = 'highpass';
+            hp.frequency.setValueAtTime(5200, now);
+
+            const g = audioCtx.createGain();
+            g.gain.setValueAtTime(0.022, now);
+
+            src.connect(hp);
+            hp.connect(g);
+            g.connect(masterGain);
+            src.start(now);
+        }
+
+        function playWoodRim() {
+            if (!audioCtx || !masterGain) return;
+            const now = audioCtx.currentTime;
+            const osc = audioCtx.createOscillator();
+            const g = audioCtx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(780, now);
+            osc.frequency.exponentialRampToValueAtTime(220, now + 0.045);
+
+            g.gain.setValueAtTime(0.035, now);
+            g.gain.exponentialRampToValueAtTime(0.0001, now + 0.055);
+
+            osc.connect(g);
+            g.connect(masterGain);
+            osc.start(now);
+            osc.stop(now + 0.06);
+        }
+
+        function playBossaStep() {
+            if (!audioCtx || !isAudioPlaying) return;
+            const bar = Math.floor(stepIndex / 8) % BOSSA_PROGRESSION.length;
+            const beat = stepIndex % 8;
+            const current = BOSSA_PROGRESSION[bar];
+
+            // Shaker halus setiap eighth-note
+            playShaker();
+
+            // Pola rimshot Bossa Nova Clave (3-2)
+            if (beat === 0 || beat === 3 || beat === 6) {
+                playWoodRim();
+            }
+
+            // Root-Fifth Bass Bossa
+            if (beat === 0 || beat === 4) {
+                playFeltPianoNote(current.root, 0.075, 0.6);
+            } else if (beat === 3 || beat === 7) {
+                playFeltPianoNote(current.fifth, 0.05, 0.45);
+            }
+
+            // Rhodes Comping
+            if (beat === 0 || beat === 3 || beat === 6) {
+                current.chord.forEach((f, idx) => {
+                    playFeltPianoNote(f, 0.016, idx === 0 ? 0.9 : 0.75);
+                });
+            }
+
+            stepIndex++;
+        }
+
+        function playBalladStep() {
+            if (!audioCtx || !isAudioPlaying) return;
+            const bar = Math.floor(stepIndex / 8) % BALLAD_PROGRESSION.length;
+            const beat = stepIndex % 8;
+            const current = BALLAD_PROGRESSION[bar];
+
+            if (beat === 0) {
+                playWarmPad(current.pad, 4.4);
+                playFeltPianoNote(current.bass, 0.055, 3.8);
+            }
+
+            const note = current.arp[beat];
+            if (note) {
+                playFeltPianoNote(note, 0.028, 2.2);
+            }
+
+            stepIndex++;
+        }
+
+        function playUnlockChime() {
+            if (!audioCtx) return;
+            const notes = [523.25, 659.25, 783.99, 1046.50]; // C5 E5 G5 C6
+            notes.forEach((freq, i) => {
+                setTimeout(() => {
+                    playFeltPianoNote(freq, 0.045, 2.0);
+                }, i * 110);
+            });
+        }
+
+        function startJazzLoop() {
+            clearInterval(jazzInterval);
+            clearTimeout(transitionTimer);
+            isTransitioningSong = false;
+            stepIndex = 0;
+            const isUnlocked = isSimulationMode || Date.now() >= TARGET_DATE;
+            currentSongMode = isUnlocked ? 'ballad' : 'bossa';
+
+            if (currentSongMode === 'ballad') {
+                audioLabel.textContent = "2027 Song";
+                playBalladStep();
+                jazzInterval = setInterval(playBalladStep, BALLAD_STEP_MS);
+            } else {
+                audioLabel.textContent = "Bossa On";
+                playBossaStep();
+                jazzInterval = setInterval(playBossaStep, STEP_MS);
+            }
+        }
+
+        function playMidnightBridge() {
+            if (!audioCtx || !jazzFilter) return;
+            const now = audioCtx.currentTime;
+
+            // 1. Warm sustaining swell chord (resolving menuju Cmaj9 lagu 2027)
+            playWarmPad([130.81, 196.00, 246.94, 329.63], 4.2);
+
+            // 2. Ascending soft felt-piano arpeggio sebagai jembatan melodi
+            const bridgeNotes = [261.63, 329.63, 392.00, 493.88, 587.33, 659.25];
+            bridgeNotes.forEach((freq, idx) => {
+                setTimeout(() => {
+                    if (!isAudioPlaying) return;
+                    playFeltPianoNote(freq, 0.028 + idx * 0.002, 2.8);
+                }, idx * 210);
+            });
+        }
+
+        function syncAudioSongMode(isUnlocked) {
+            if (!isAudioPlaying || !audioCtx || !masterGain) return;
+            const desiredMode = isUnlocked ? 'ballad' : 'bossa';
+            if (desiredMode === currentSongMode || isTransitioningSong) return;
+
+            isTransitioningSong = true;
+            const now = audioCtx.currentTime;
+
+            // Hentikan loop lama secara perlahan dengan fade out halus
+            masterGain.gain.cancelScheduledValues(now);
+            masterGain.gain.setValueAtTime(masterGain.gain.value, now);
+            masterGain.gain.linearRampToValueAtTime(0.08, now + 1.1);
+
+            clearInterval(jazzInterval);
+            clearTimeout(transitionTimer);
+
+            if (desiredMode === 'ballad') {
+                audioLabel.textContent = "2027 Song";
+                // Mainkan bridging lembut menuju lagu 2027
+                playMidnightBridge();
+                masterGain.gain.linearRampToValueAtTime(0.75, now + 2.2);
+
+                transitionTimer = setTimeout(() => {
+                    if (!isAudioPlaying) {
+                        isTransitioningSong = false;
+                        return;
+                    }
+                    stepIndex = 0;
+                    currentSongMode = 'ballad';
+                    isTransitioningSong = false;
+                    masterGain.gain.cancelScheduledValues(audioCtx.currentTime);
+                    masterGain.gain.setValueAtTime(masterGain.gain.value, audioCtx.currentTime);
+                    masterGain.gain.linearRampToValueAtTime(0.85, audioCtx.currentTime + 1.2);
+                    playBalladStep();
+                    jazzInterval = setInterval(playBalladStep, BALLAD_STEP_MS);
+                }, 1550);
+            } else {
+                audioLabel.textContent = "Bossa On";
+                transitionTimer = setTimeout(() => {
+                    if (!isAudioPlaying) {
+                        isTransitioningSong = false;
+                        return;
+                    }
+                    stepIndex = 0;
+                    currentSongMode = 'bossa';
+                    isTransitioningSong = false;
+                    masterGain.gain.cancelScheduledValues(audioCtx.currentTime);
+                    masterGain.gain.setValueAtTime(masterGain.gain.value, audioCtx.currentTime);
+                    masterGain.gain.linearRampToValueAtTime(0.85, audioCtx.currentTime + 1.2);
+                    playBossaStep();
+                    jazzInterval = setInterval(playBossaStep, STEP_MS);
+                }, 1150);
+            }
+        }
+
+        /**
+         * ====================================================================
+         * 4. LOGIKA COUNTDOWN, PROGRESS BAR & TIME-LOCK
+         * ====================================================================
+         */
+        function updateTimer() {
+            const now = Date.now();
+            const distance = TARGET_DATE - now;
+            const isUnlocked = isSimulationMode || distance <= 0;
+
+            const totalDuration = TARGET_DATE - START_OF_2026;
+            const elapsed = Math.min(Math.max(now - START_OF_2026, 0), totalDuration);
+            const pct = isUnlocked ? 100 : (elapsed / totalDuration) * 100;
+            yearProgressBar.style.width = `${pct.toFixed(4)}%`;
+            yearProgressText.textContent = `${pct.toFixed(2)}%`;
+
+            if (!isUnlocked) {
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                cdDays.textContent = padZero(days);
+                cdHours.textContent = padZero(hours);
+                cdMinutes.textContent = padZero(minutes);
+                cdSeconds.textContent = padZero(seconds);
+
+                if (lastSecondValue !== seconds) {
+                    cdSeconds.classList.remove('tick-pulse');
+                    void cdSeconds.offsetWidth;
+                    cdSeconds.classList.add('tick-pulse');
+                    lastSecondValue = seconds;
+                }
+
+                lockedRemainingText.textContent = `Tersisa: ${days} hari, ${padZero(hours)}:${padZero(minutes)}:${padZero(seconds)}`;
+
+                countdownGrid.classList.remove('hidden');
+                countdownLabel.classList.remove('hidden');
+                yearProgressWrapper.classList.remove('hidden');
+                countdownReached.classList.add('hidden');
+
+                timeLockedView.classList.remove('hidden');
+                secretFormView.classList.add('hidden');
+                secretMessageView.classList.add('hidden');
+
+                iconLocked.classList.remove('hidden');
+                iconUnlocked.classList.add('hidden');
+                lockIconWrapper.classList.remove('bg-gold-500/25', 'border-gold-400');
+                secretSubtitle.textContent = "well well well, tunggu 1 Januari dulu yak.";
+            } else {
+                countdownGrid.classList.add('hidden');
+                countdownLabel.classList.add('hidden');
+                yearProgressWrapper.classList.add('hidden');
+                countdownReached.classList.remove('hidden');
+
+                timeLockedView.classList.add('hidden');
+                if (secretMessageView.classList.contains('hidden')) {
+                    secretFormView.classList.remove('hidden');
+                }
+
+                iconLocked.classList.add('hidden');
+                iconUnlocked.classList.remove('hidden');
+                lockIconWrapper.classList.add('bg-gold-500/25', 'border-gold-400');
+                secretSubtitle.textContent = "Masukkan kode sesuai yang dikasih ya.";
+
+                if (!hasCelebratedNewYear) {
+                    hasCelebratedNewYear = true;
+                    triggerFireworkBurst(5);
+                    triggerGoldConfetti(70);
+                }
+            }
+
+            syncAudioSongMode(isUnlocked);
+        }
+
+        /**
+         * ====================================================================
+         * 5. LOGIKA PEMBUKAAN PESAN RAHASIA & SALIN PESAN
+         * ====================================================================
+         */
+        secretForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const rawInput = secretCodeInput.value.trim().toUpperCase();
+            errorBox.classList.add('hidden');
+
+            if (!rawInput) {
+                showError("Masukin dulu kodenya baru bisa dibuka WOE!😤😡");
+                return;
+            }
+
+            if (DAFTAR_PESAN_RAHASIA[rawInput]) {
+                const data = DAFTAR_PESAN_RAHASIA[rawInput];
+                msgCodeBadge.textContent = `KODE: ${rawInput}`;
+                msgRecipientName.textContent = data.nama;
+                msgContent.textContent = data.pesan;
+                msgVerse.textContent = data.ayat ? `"${data.ayat}"` : "";
+
+                secretFormView.classList.add('hidden');
+                secretMessageView.classList.remove('hidden', 'animate-envelope-open');
+                void secretMessageView.offsetWidth;
+                secretMessageView.classList.add('animate-envelope-open');
+
+                if (typeof playUnlockChime === 'function' && audioCtx) {
+                    playUnlockChime();
+                }
+                triggerFireworkBurst(6);
+                triggerGoldConfetti(90);
+            } else {
+                showError("Sorry, pesannya gada. Pastiin kodemu BENAR! (pake capslocknya ya!)");
+            }
+        });
+
+        function showError(message) {
+            errorBox.textContent = message;
+            errorBox.classList.remove('hidden');
+            secretCodeInput.classList.remove('animate-shake');
+            errorBox.classList.remove('animate-shake');
+            void secretCodeInput.offsetWidth;
+            secretCodeInput.classList.add('animate-shake');
+            errorBox.classList.add('animate-shake');
+        }
+
+        closeSecretBtn.addEventListener('click', function() {
+            secretMessageView.classList.add('hidden');
+            secretFormView.classList.remove('hidden');
+            secretCodeInput.value = '';
+            errorBox.classList.add('hidden');
+            copyBtnText.textContent = "Salin Pesan";
+            copyIconDefault.classList.remove('hidden');
+            copyIconCheck.classList.add('hidden');
+        });
+
+        copySecretBtn.addEventListener('click', function() {
+            const textToCopy = `Untuk ${msgRecipientName.textContent},\n\n${msgContent.textContent}${msgVerse.textContent ? '\n\n' + msgVerse.textContent : ''}`;
+            const tempTextarea = document.createElement('textarea');
+            tempTextarea.value = textToCopy;
+            tempTextarea.style.position = 'fixed';
+            tempTextarea.style.opacity = '0';
+            document.body.appendChild(tempTextarea);
+            tempTextarea.select();
+            try {
+                document.execCommand('copy');
+                copyBtnText.textContent = "Tersalin!";
+                copyIconDefault.classList.add('hidden');
+                copyIconCheck.classList.remove('hidden');
+                setTimeout(() => {
+                    copyBtnText.textContent = "Salin Pesan";
+                    copyIconDefault.classList.remove('hidden');
+                    copyIconCheck.classList.add('hidden');
+                }, 2200);
+            } catch (err) {
+                copyBtnText.textContent = "Gagal Menyalin";
+            }
+            document.body.removeChild(tempTextarea);
+        });
+
+        /**
+         * ====================================================================
+         * 7. COZY NEW YEAR BOSSA NOVA — VINYL CRACKLE & TOGGLE
+         * ====================================================================
+         */
+        function startVinylCrackle() {
+            if (!audioCtx || vinylSource) return;
+            const bufferSize = audioCtx.sampleRate * 2;
+            const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+            const data = buffer.getChannelData(0);
+
+            for (let i = 0; i < bufferSize; i++) {
+                let sample = (Math.random() * 2 - 1) * 0.015;
+                if (Math.random() < 0.0008) {
+                    sample += (Math.random() * 2 - 1) * 0.14;
+                }
+                data[i] = sample;
+            }
+
+            vinylSource = audioCtx.createBufferSource();
+            vinylSource.buffer = buffer;
+            vinylSource.loop = true;
+
+            const vinylFilter = audioCtx.createBiquadFilter();
+            vinylFilter.type = 'bandpass';
+            vinylFilter.frequency.setValueAtTime(1400, audioCtx.currentTime);
+            vinylFilter.Q.setValueAtTime(0.8, audioCtx.currentTime);
+
+            const vinylGain = audioCtx.createGain();
+            vinylGain.gain.setValueAtTime(0.18, audioCtx.currentTime);
+
+            vinylSource.connect(vinylFilter);
+            vinylFilter.connect(vinylGain);
+            vinylGain.connect(masterGain);
+            vinylSource.start();
+        }
+
+        function stopVinylCrackle() {
+            if (vinylSource) {
+                try { vinylSource.stop(); } catch (e) {}
+                vinylSource.disconnect();
+                vinylSource = null;
+            }
+        }
+
+        function startMusicAutomatically() {
+            try {
+                initAudio();
+                isAudioPlaying = true;
+                startVinylCrackle();
+                startJazzLoop();
+
+                const syncAudioUI = () => {
+                    if (audioCtx && audioCtx.state === 'running' && isAudioPlaying) {
+                        audioIconOff.classList.add('hidden');
+                        audioEq.classList.remove('hidden');
+                        audioEq.classList.add('flex');
+                        audioLabel.textContent = currentSongMode === 'ballad' ? "2027 Song" : "Bossa On";
+                    } else {
+                        audioIconOff.classList.remove('hidden');
+                        audioEq.classList.add('hidden');
+                        audioEq.classList.remove('flex');
+                        audioLabel.textContent = "Tap for Sound";
+                    }
+                };
+
+                syncAudioUI();
+
+                // Jika browser memblokir autoplay sebelum ada interaksi (kebijakan browser modern),
+                // aktifkan otomatis tepat pada klik / sentuhan / tombol pertama di mana saja.
+                const unlockEvents = ['pointerdown', 'click', 'touchstart', 'keydown'];
+                const resumeOnInteraction = () => {
+                    if (!isAudioPlaying) return;
+                    if (audioCtx && audioCtx.state === 'suspended') {
+                        audioCtx.resume().then(() => {
+                            syncAudioUI();
+                            if (audioCtx.state === 'running') {
+                                unlockEvents.forEach(evt => document.removeEventListener(evt, resumeOnInteraction, true));
+                            }
+                        }).catch(() => {});
+                    } else if (audioCtx && audioCtx.state === 'running') {
+                        syncAudioUI();
+                        unlockEvents.forEach(evt => document.removeEventListener(evt, resumeOnInteraction, true));
+                    }
+                };
+
+                if (audioCtx && audioCtx.state === 'suspended') {
+                    unlockEvents.forEach(evt => document.addEventListener(evt, resumeOnInteraction, { capture: true, passive: true }));
+                }
+            } catch (e) {
+                isAudioPlaying = false;
+            }
+        }
+
+        audioToggleBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            initAudio();
+            isAudioPlaying = !isAudioPlaying;
+
+            if (isAudioPlaying) {
+                audioIconOff.classList.add('hidden');
+                audioEq.classList.remove('hidden');
+                audioEq.classList.add('flex');
+                audioLabel.textContent = "Jazz On";
+                startVinylCrackle();
+                startJazzLoop();
+            } else {
+                audioIconOff.classList.remove('hidden');
+                audioEq.classList.add('hidden');
+                audioEq.classList.remove('flex');
+                audioLabel.textContent = "Jazz Off";
+                clearInterval(jazzInterval);
+                stopVinylCrackle();
+            }
+        });
+
+        /**
+         * ====================================================================
+         * 8. ANIMASI CANVAS: BINTANG, BINTANG JATUH, KEMBANG API & KONFETI EMAS
+         * ====================================================================
+         */
+        const canvas = document.getElementById('bg-canvas');
+        const ctx = canvas.getContext('2d');
+        let width, height;
+        let stars = [];
+        let shootingStars = [];
+        let particles = [];
+        let confetti = [];
+
+        function resizeCanvas() {
+            width = canvas.width = window.innerWidth;
+            height = canvas.height = window.innerHeight;
+            initStars();
+        }
+
+        function initStars() {
+            stars = [];
+            const starCount = Math.min(Math.floor((width * height) / 7800), 170);
+            for (let i = 0; i < starCount; i++) {
+                stars.push({
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    radius: Math.random() * 1.6 + 0.3,
+                    alpha: Math.random(),
+                    speed: Math.random() * 0.015 + 0.004
+                });
+            }
+        }
+
+        function spawnShootingStar() {
+            shootingStars.push({
+                x: Math.random() * width * 0.85,
+                y: Math.random() * height * 0.35,
+                len: Math.random() * 95 + 65,
+                speed: Math.random() * 10 + 9,
+                angle: Math.PI / 4 + (Math.random() - 0.5) * 0.25,
+                alpha: 1
+            });
+        }
+
+        function createFirework(x, y, count = 46) {
+            const colors = ['#FAF0CA', '#F5E1A4', '#D4AF37', '#FFFFFF', '#FFE8A3', '#93C5FD'];
+            for (let i = 0; i < count; i++) {
+                const angle = (Math.PI * 2 / count) * i + (Math.random() - 0.5) * 0.25;
+                const speed = Math.random() * 4 + 1.1;
+                particles.push({
+                    x: x,
+                    y: y,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed,
+                    alpha: 1,
+                    decay: Math.random() * 0.016 + 0.01,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    size: Math.random() * 2.2 + 0.8
+                });
+            }
+        }
+
+        function triggerFireworkBurst(times = 3) {
+            for (let i = 0; i < times; i++) {
+                setTimeout(() => {
+                    const fx = width * (0.18 + Math.random() * 0.64);
+                    const fy = height * (0.14 + Math.random() * 0.34);
+                    createFirework(fx, fy);
+                }, i * 320);
+            }
+        }
+
+        function triggerGoldConfetti(count = 60) {
+            const colors = ['#FAF0CA', '#F5E1A4', '#D4AF37', '#E5C158', '#FFFFFF'];
+            for (let i = 0; i < count; i++) {
+                confetti.push({
+                    x: width * 0.5 + (Math.random() - 0.5) * width * 0.7,
+                    y: -20 - Math.random() * 120,
+                    w: Math.random() * 7 + 4,
+                    h: Math.random() * 4 + 3,
+                    vx: (Math.random() - 0.5) * 2.4,
+                    vy: Math.random() * 2.8 + 1.8,
+                    rot: Math.random() * Math.PI * 2,
+                    rotSpeed: (Math.random() - 0.5) * 0.14,
+                    alpha: 1,
+                    color: colors[Math.floor(Math.random() * colors.length)]
+                });
+            }
+        }
+
+        document.addEventListener('click', function(e) {
+            const tag = e.target.tagName.toLowerCase();
+            if (['button', 'input', 'textarea', 'a', 'label', 'svg', 'path'].includes(tag)) return;
+            createFirework(e.clientX, e.clientY, 36);
+        });
+
+        function animate() {
+            ctx.clearRect(0, 0, width, height);
+
+            for (let star of stars) {
+                star.alpha += star.speed;
+                if (star.alpha > 1 || star.alpha < 0.15) star.speed = -star.speed;
+                ctx.beginPath();
+                ctx.arc(star.x, star.y, star.radius, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(245, 225, 164, ${star.alpha * 0.75})`;
+                ctx.fill();
+            }
+
+            if (Math.random() < 0.004 && shootingStars.length < 2) {
+                spawnShootingStar();
+            }
+            for (let i = shootingStars.length - 1; i >= 0; i--) {
+                const s = shootingStars[i];
+                s.x += Math.cos(s.angle) * s.speed;
+                s.y += Math.sin(s.angle) * s.speed;
+                s.alpha -= 0.018;
+
+                if (s.alpha <= 0) {
+                    shootingStars.splice(i, 1);
+                } else {
+                    const tailX = s.x - Math.cos(s.angle) * s.len;
+                    const tailY = s.y - Math.sin(s.angle) * s.len;
+                    const grad = ctx.createLinearGradient(s.x, s.y, tailX, tailY);
+                    grad.addColorStop(0, `rgba(250, 240, 202, ${s.alpha})`);
+                    grad.addColorStop(1, 'rgba(250, 240, 202, 0)');
+                    ctx.beginPath();
+                    ctx.moveTo(s.x, s.y);
+                    ctx.lineTo(tailX, tailY);
+                    ctx.strokeStyle = grad;
+                    ctx.lineWidth = 1.6;
+                    ctx.stroke();
+                }
+            }
+
+            for (let i = particles.length - 1; i >= 0; i--) {
+                const p = particles[i];
+                p.x += p.vx;
+                p.y += p.vy;
+                p.vy += 0.042;
+                p.alpha -= p.decay;
+
+                if (p.alpha <= 0) {
+                    particles.splice(i, 1);
+                } else {
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                    ctx.fillStyle = p.color;
+                    ctx.globalAlpha = p.alpha;
+                    ctx.fill();
+                    ctx.globalAlpha = 1;
+                }
+            }
+
+            for (let i = confetti.length - 1; i >= 0; i--) {
+                const c = confetti[i];
+                c.x += c.vx;
+                c.y += c.vy;
+                c.rot += c.rotSpeed;
+                if (c.y > height * 0.85) c.alpha -= 0.025;
+
+                if (c.alpha <= 0 || c.y > height + 20) {
+                    confetti.splice(i, 1);
+                } else {
+                    ctx.save();
+                    ctx.translate(c.x, c.y);
+                    ctx.rotate(c.rot);
+                    ctx.globalAlpha = c.alpha;
+                    ctx.fillStyle = c.color;
+                    ctx.fillRect(-c.w / 2, -c.h / 2, c.w, c.h);
+                    ctx.restore();
+                }
+            }
+
+            if ((isSimulationMode || Date.now() >= TARGET_DATE) && Math.random() < 0.008) {
+                createFirework(width * (0.15 + Math.random() * 0.7), height * (0.1 + Math.random() * 0.4));
+            }
+
+            requestAnimationFrame(animate);
+        }
+
+        window.addEventListener('resize', resizeCanvas);
+        window.onload = function() {
+            resizeCanvas();
+            updateTimer();
+            setInterval(updateTimer, 1000);
+            animate();
+            startMusicAutomatically();
+        };
+    </script>
+</body>
+</html>
